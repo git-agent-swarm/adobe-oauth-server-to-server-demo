@@ -1,0 +1,20 @@
+{
+  "name": "adobe-oauth-server-to-server-demo",
+  "version": "1.0.0",
+  "description": "No-secret Adobe OAuth Server-to-Server token client proof with tests.",
+  "type": "module",
+  "main": "src/adobeTokenClient.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "adobe",
+    "oauth2",
+    "server-to-server",
+    "client-credentials",
+    "api-integration"
+  ],
+  "author": "Kobey Broussard",
+  "license": "MIT"
+}
