@@ -55,7 +55,7 @@ Routes:
 
 Built by Kobey Dev Services as an Adobe/API integration proof.
 
-- Portfolio: https://kobeydev.web.app
+- Portfolio: https://kobeydev.com
 - GitHub org: https://github.com/git-agent-swarm
 - Google Developer profile: https://me.developers.google.com/u/116492041557080639666
 - Adobe docs: https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/
